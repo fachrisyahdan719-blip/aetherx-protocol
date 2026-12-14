@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aetherx-protocol"
+version = "6.2.1"
+description = "Autonomous Machine-to-Machine (M2M) Economic Settlement, Escrow & Oracle Protocol for AI Agents — founded by Fachri Syahdan Lubis."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Fachri Syahdan Lubis" }]
+maintainers = [{ name = "Fachri Syahdan Lubis" }]
+keywords = [
+    "ai-agents",
+    "mcp",
+    "a2a",
+    "m2m-economy",
+    "escrow",
+    "oracle",
+    "aether-x",
+    "axm",
+    "fachri-syahdan-lubis"
+]
+dependencies = [
+    "ecdsa>=0.19.0",
+    "flask>=3.0.0",
+    "mcp>=1.0.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+aetherx-node = "aetherx_core:main"
+
+[tool.setuptools]
+py-modules = ["aetherx_core", "aetherx_sdk"]

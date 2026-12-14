@@ -1,0 +1,21 @@
+# AETHER-X Local Wallets & Ledger Data (CRITICAL: Do not commit private keys)
+*wallet*.json
+*ledger*.json
+*.tmp
+
+# Python Build & Packaging Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual Environments & IDE
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
